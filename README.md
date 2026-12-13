@@ -12,6 +12,12 @@ Fraud is rare (about 0.39% of transactions) but expensive (about $1.13M in this 
 - **Size:** about 556K rows, 22 original columns (synthetic, simulated transactions)
 - The raw CSV is not included in this repo. Download it from Kaggle and point Power Query to it.
 
+Tools
+MySQL 8 (MySQL Workbench), Power BI Desktop, Power Query (M), DAX
+
+Part 1: SQL Analysis (MySQL)
+Part 2: Power BI Dashboard
+
 ## Dashboard Pages
 | Page | What it shows |
 |---|---|
