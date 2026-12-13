@@ -12,11 +12,11 @@ Fraud is rare (about 0.39% of transactions) but expensive (about $1.13M in this 
 - **Size:** about 556K rows, 22 original columns (synthetic, simulated transactions)
 - The raw CSV is not included in this repo. Download it from Kaggle and point Power Query to it.
 
-Tools
+## Tools
 MySQL 8 (MySQL Workbench), Power BI Desktop, Power Query (M), DAX
 
-Part 1: SQL Analysis (MySQL)
-Part 2: Power BI Dashboard
+## Part 1: SQL Analysis (MySQL).
+## Part 2: Power BI Dashboard.
 
 ## Dashboard Pages
 | Page | What it shows |
@@ -45,10 +45,6 @@ Fraud Transactions = CALCULATE(COUNTROWS(Transactions), Transactions[is_fraud] =
 Fraud Rate % = DIVIDE([Fraud Transactions], [Total Transactions])
 Avg Fraud Ticket = DIVIDE([Fraud Amount], [Fraud Transactions])
 ```
-
-## Files
-- `Fraud_Dashboard.pdf`: static export of all pages
-- `screenshots`: images of each page
 
 ## Tools
 Power BI Desktop, Power Query (M), DAX
